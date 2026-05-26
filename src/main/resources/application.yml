@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: workforce-planning
+
+workforce:
+  planning:
+    solving-duration-minutes: 1
